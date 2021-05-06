@@ -12,3 +12,13 @@ The Drone spawns a wireless access point to which we will connect via the raspbe
 
 The code to steer the drone is based on 'https://github.com/damiafuentes/DJITelloPy' and will be augmented by us to fly certain paths and read out data.
 
+
+To start a run, login to the raspberry switch on the drone via the button (there is no wake-on-wan):
+
+'cd dronelab'
+
+'./runner.sh' 
+
+cat runner.sh:
+
+python3 /home/pi/dronelab/runDrone.py --move_mode fixroute --save_stream --save_meta --ops_mode
