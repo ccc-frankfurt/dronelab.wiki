@@ -6,3 +6,6 @@ The communication between raspberry and drone will take place via udp, the SDK i
 
 https://dl-cdn.ryzerobotics.com/downloads/Tello/Tello%20SDK%202.0%20User%20Guide.pdf
 
+
+The Drone spawns a wireless access point to which we will connect via the raspberry wlan interface. The current SSID is `TELLO-588A0C`
+
