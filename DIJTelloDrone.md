@@ -24,7 +24,7 @@ cat runner.sh:
 python3 /home/pi/dronelab/runDrone.py --move_mode fixroute --save_stream --save_meta --ops_mode
 
 
-There is a cronjob running the runner script every second to check if someone switch on the drone.
+There is a cronjob running the runner script every minute to check if someone switch on the drone.
 
 crontab -l 
 
