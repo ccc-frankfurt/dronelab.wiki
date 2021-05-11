@@ -15,17 +15,16 @@ The code to steer the drone is based on 'https://github.com/damiafuentes/DJITell
 
 To start a run, login to the raspberry switch on the drone via the button (there is no wake-on-wan):
 
-'cd dronelab'
+`cd dronelab`
 
-'./runner.sh' 
+`./runner.sh `
 
-cat runner.sh:
+`cat runner.sh:`
+`python3 /home/pi/dronelab/runDrone.py --move_mode fixroute --save_stream --save_meta --ops_mode`
 
-python3 /home/pi/dronelab/runDrone.py --move_mode fixroute --save_stream --save_meta --ops_mode
 
+There is a cronjob running the runner.sh script every minute to check if someone switched on the drone. If the WLAN is detectable the drone will fly in the mode set in the runner.sh script
 
-There is a cronjob running the runner script every minute to check if someone switch on the drone.
+`crontab -l `
 
-crontab -l 
-
-* * * * * /home/pi/dronelab/runner.sh
+`* * * * * /home/pi/dronelab/runner.sh`
