@@ -28,3 +28,10 @@ There is a cronjob running the runner.sh script every minute to check if someone
 `crontab -l `
 
 `* * * * * /home/pi/dronelab/runner.sh`
+
+
+The data that is currently written out to 
+
+`/home/pi/data/TELLO-588A0C` 
+
+and consist of a series of jpgs, global_meta_data, meta_data for each run and the flight path.
