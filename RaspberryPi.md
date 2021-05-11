@@ -6,4 +6,11 @@ The static ip address in the internal net is `141.2.14.152` and the hostname `dr
 
 User is 'pi', the password will be handed to you.
 
+
+Drone run data will be saved in:
+
+`/home/pi/data/`
+
+
+
 	        
