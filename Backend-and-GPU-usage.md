@@ -15,8 +15,11 @@ Please visit
 
 https://git.ccc.cs.uni-frankfurt.de/AISEL_PUBLIC/LAB/wikis/how-to-use-gpu-infrastructure
 
-for more instructions
 
-Best Regards,
+Data of the drone runs will appear on g4:
 
-AISEL Infra Team
+`/data/AISEL/dronelab/TELLO-588A0C/`
+
+
+
+
