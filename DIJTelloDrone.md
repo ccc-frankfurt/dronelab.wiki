@@ -1,11 +1,15 @@
 The drone we are using is one of the DIJ Spark series and called "Tello EDU".  
 
 https://www.ryzerobotics.com/de/tello-edu
+https://dl-cdn.ryzerobotics.com/downloads/Tello/Tello%20SDK%202.0%20User%20Guide.pdf
 
 The communication between raspberry and drone will take place via udp, the SDK is described in:
 
 https://dl-cdn.ryzerobotics.com/downloads/Tello/Tello%20SDK%202.0%20User%20Guide.pdf
 
+The mission pads should be used according to:
+
+https://dl-cdn.ryzerobotics.com/downloads/Tello/Tello%20Mission%20Pad%20User%20Guide.pdf
 
 The Drone spawns a wireless access point to which we will connect via the raspberry wlan interface. The current SSID is `TELLO-588A0C`.
 
