@@ -39,3 +39,8 @@ The data that is currently written out to
 `/home/pi/data/TELLO-588A0C` 
 
 and consist of a series of jpgs, global_meta_data, meta_data for each run and the flight path.
+
+
+FAQ:
+
+https://tellopilots.com/threads/meaning-of-tof-distance.2474/
